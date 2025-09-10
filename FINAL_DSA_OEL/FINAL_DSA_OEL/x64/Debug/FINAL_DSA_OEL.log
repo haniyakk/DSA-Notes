@@ -1,0 +1,6 @@
+﻿  FINAL_DSA_OEL.cpp
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\FINAL_DSA_OEL\FINAL_DSA_OEL\FINAL_DSA_OEL.cpp(16,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\FINAL_DSA_OEL\FINAL_DSA_OEL\FINAL_DSA_OEL.cpp(32,15): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\FINAL_DSA_OEL\FINAL_DSA_OEL\FINAL_DSA_OEL.cpp(48,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\FINAL_DSA_OEL\FINAL_DSA_OEL\FINAL_DSA_OEL.cpp(94,14): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  FINAL_DSA_OEL.vcxproj -> C:\Users\HP\OneDrive\Documents\Visual Studio 2022\FINAL_DSA_OEL\x64\Debug\FINAL_DSA_OEL.exe

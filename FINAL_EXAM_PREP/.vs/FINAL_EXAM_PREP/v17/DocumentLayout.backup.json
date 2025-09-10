@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16FEB7DC-410F-44DC-A22C-724296C1AE8E}|FINAL_EXAM_PREP\\FINAL_EXAM_PREP.vcxproj|C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\FINAL_EXAM_PREP\\GraphUsingLL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{16FEB7DC-410F-44DC-A22C-724296C1AE8E}|FINAL_EXAM_PREP\\FINAL_EXAM_PREP.vcxproj|solutionrelative:FINAL_EXAM_PREP\\GraphUsingLL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16FEB7DC-410F-44DC-A22C-724296C1AE8E}|FINAL_EXAM_PREP\\FINAL_EXAM_PREP.vcxproj|C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\FINAL_EXAM_PREP\\depthOfTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{16FEB7DC-410F-44DC-A22C-724296C1AE8E}|FINAL_EXAM_PREP\\FINAL_EXAM_PREP.vcxproj|solutionrelative:FINAL_EXAM_PREP\\depthOfTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "depthOfTree.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\FINAL_EXAM_PREP\\depthOfTree.cpp",
+              "RelativeDocumentMoniker": "FINAL_EXAM_PREP\\depthOfTree.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\FINAL_EXAM_PREP\\depthOfTree.cpp",
+              "RelativeToolTip": "FINAL_EXAM_PREP\\depthOfTree.cpp",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAiwLkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-18T20:28:20.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GraphUsingLL.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\FINAL_EXAM_PREP\\GraphUsingLL.cpp",
+              "RelativeDocumentMoniker": "FINAL_EXAM_PREP\\GraphUsingLL.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_EXAM_PREP\\FINAL_EXAM_PREP\\GraphUsingLL.cpp*",
+              "RelativeToolTip": "FINAL_EXAM_PREP\\GraphUsingLL.cpp*",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T19:28:17.993Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

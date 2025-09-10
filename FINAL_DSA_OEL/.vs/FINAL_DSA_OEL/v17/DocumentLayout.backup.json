@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_DSA_OEL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{182CA6C7-6D8D-49E2-B15D-BAB4EE8031DF}|FINAL_DSA_OEL\\FINAL_DSA_OEL.vcxproj|C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_DSA_OEL\\FINAL_DSA_OEL\\FINAL_DSA_OEL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{182CA6C7-6D8D-49E2-B15D-BAB4EE8031DF}|FINAL_DSA_OEL\\FINAL_DSA_OEL.vcxproj|solutionrelative:FINAL_DSA_OEL\\FINAL_DSA_OEL.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FINAL_DSA_OEL.cpp",
+              "DocumentMoniker": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_DSA_OEL\\FINAL_DSA_OEL\\FINAL_DSA_OEL.cpp",
+              "RelativeDocumentMoniker": "FINAL_DSA_OEL\\FINAL_DSA_OEL.cpp",
+              "ToolTip": "C:\\Users\\HP\\OneDrive\\Documents\\Visual Studio 2022\\FINAL_DSA_OEL\\FINAL_DSA_OEL\\FINAL_DSA_OEL.cpp*",
+              "RelativeToolTip": "FINAL_DSA_OEL\\FINAL_DSA_OEL.cpp*",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAqwOAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-29T03:51:23.947Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

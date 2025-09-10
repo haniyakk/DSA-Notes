@@ -1,0 +1,6 @@
+﻿  Heap.cpp
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\DSATPC\DSATPC\Heap.cpp(15,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\DSATPC\DSATPC\Heap.cpp(44,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\DSATPC\DSATPC\Heap.cpp(78,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\HP\OneDrive\Documents\Visual Studio 2022\DSATPC\DSATPC\Heap.cpp(107,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  DSATPC.vcxproj -> C:\Users\HP\OneDrive\Documents\Visual Studio 2022\DSATPC\x64\Debug\DSATPC.exe
